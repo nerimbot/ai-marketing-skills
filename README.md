@@ -31,6 +31,10 @@ Two ways, pick whichever fits. Both do the same job: make your AI read the right
 
 Once it is in, Claude pulls the principles and the matching playbook automatically before any marketing work.
 
+### Option 1b: Give every subagent access to it (Claude Code)
+
+If you use subagents (the Agent tool / Task tool in Claude Code) and want ALL of them, not just your main session, to run marketing work this way, clone this repo and copy `.claude/agents/marketing.md` into your own project's `.claude/agents/` folder (or `~/.claude/agents/` for every project). It defines a `marketing` subagent that reads `jaredrhod-marketing/` before writing anything, so any agent can delegate a marketing task to it instead of writing copy cold.
+
 ### Option 2: Drop it into your Obsidian vault
 
 If you run the AI Memory Vault, this is the deeper integration, and it is the exact structure I use.
